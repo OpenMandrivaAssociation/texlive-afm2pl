@@ -3,10 +3,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	convert AFM to TeX property list (.pl) metrics
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/afm2pl
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/afm2pl.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/afm2pl.doc.r%{tl_revision}.tar.xz
